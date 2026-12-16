@@ -1,0 +1,14 @@
+# ── LLM Wiki Config ──────────────────────────────────────────────────────────
+# Adjust the values below for your machine.
+#
+# venv: path to a Python virtual environment (optional)
+# converter: markitdown (default, fast) | docling (better for scanned PDFs)
+# projects: list of your wiki projects
+
+venv: ~/code/venv
+converter: docling
+
+projects:
+  - name: default
+    root: /path/to/your/wiki
+    description: Your main wiki
