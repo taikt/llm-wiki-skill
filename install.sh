@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ──────────────────────────────────────────────────────────────
-# llm-wiki — Install skill vào project hiện tại
+# llm-wiki — Install the skill into the current project
 # Usage: bash <(curl -fsSL https://raw.githubusercontent.com/taikt/llm-wiki-skill/main/install.sh)
 # ──────────────────────────────────────────────────────────────
 set -euo pipefail
